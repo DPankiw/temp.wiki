@@ -32,7 +32,7 @@ There is one general instance setting table ("InstanceSetting") and a number of 
 
 ***
 
-## Hardcoded stuffs
+# Hardcoded stuffs
 
 Codes - Authority; School (onenote)
 
