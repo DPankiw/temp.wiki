@@ -1,5 +1,5 @@
 ***
-# Instance tables
+# 1. Instance tables
 One record in each table for each instance (school, demo, etc).
 
 `Instance` is the main table. Schools that are not using SchoolCloud aren't deleted, but have their "Active" column set to false.
@@ -28,11 +28,11 @@ There is one general instance setting table ("InstanceSetting") and a number of 
 
 
 -   setup/code tables
--   queue tables
+-   queue tables ([see](https://github.com/DPankiw/temp/wiki/Home/_edit#17-queue-tables))
 
 ***
 
-# Hardcoded stuffs
+# 2. Hardcoded stuffs
 
 Codes - Authority; School (onenote)
 
@@ -54,7 +54,7 @@ How/where school days are calculated
 
 ***
 
-# User tables
+# 3. User tables
 
 AspNetUsers & UserProfile
 
@@ -85,7 +85,7 @@ Include defaults for parents, students?
 (meh)
 
 
-# Misc db stuff
+# 4. Misc db stuff
 
 Tables can have soft deletion and/or invisible
 <details>
@@ -106,7 +106,7 @@ Tables can have soft deletion and/or invisible
 
 To get instanceID from student, have to go child family)
 
-# Student stuff
+# 5. Student stuff
 
 Child.studentIDexternal
 
@@ -126,7 +126,7 @@ studentinfo.StateProvinceId \<\> 'isapplication'
 
 query to match dashboard default?
 
-# Family stuff
+# 6. Family stuff
 
 Child
 
@@ -140,13 +140,13 @@ Link between parent account and parents – find query
 
 Family enrolment?
 
-# contacts
+# 7. contacts
 
 contactType table?
 
 eg a church is a contact
 
-# school year (settings) and things are are school year driven
+# 8. school year (settings) and things are are school year driven
 
 sections
 
@@ -159,11 +159,11 @@ tables; where in SC
 | could put in stuff about section-term and updating it  (where it's shown in SC)  |
 |----------------------------------------------------------------------------------|
 
-## Terms
+## 8.1 Terms
 
 explain terms and updating terms for sites????
 
-# School enrolments
+# 9. School enrolments
 
 like school enrolment has the data that varies from year to year for a student
 
@@ -173,7 +173,7 @@ link to other wiki: https://github.com/kmichetti/CFIS/wiki/Tips,-Hotkeys,-Comman
 
 Studentschoolenrolment.StateProvinceId \<\> 'isapplication'
 
-# Applications
+# 10. Applications
 
 Not every school uses – see InstanceSetting.UseApplications
 
@@ -191,7 +191,7 @@ Studentschoolenrolment.StateProvinceId \<\> 'isapplication'
 
 studentinfo.StateProvinceId \<\> 'isapplication'
 
-# Report cards?
+# 11. Report cards?
 
 Templates
 
@@ -199,7 +199,7 @@ Outcome vs marks?
 
 Where to start debugging??
 
-# Sections – courses
+# 12. Sections – courses
 
 Courses – pasi and non-pasi
 
@@ -213,7 +213,7 @@ Or was that class(es) only??
 
 program.cs --\> used for one-offs (datafixes)
 
-# ?? Misc table connections
+# 13. ?? Misc table connections
 
 Attendance: AttendanceDay AttendanceRoom …
 
@@ -227,19 +227,19 @@ Term codes??
 
 location-rooms(-schedules?)
 
-# Admin page in SC
+# 14. Admin page in SC
 
 batch jobs
 
 Codes can be setup here (snap, list?)
 
-# Notes
+# 15. Notes
 
 |                                                                                                                                                                        |
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | select NT.code ,\* from notestudent NS left join note N on NS.noteid = N.id left join notetype NT on N.NoteTypeId = NT.id where StudentInfoid = 65419 order by NT.code |
 
-# Files
+# 16. Files
 
 Tables
 
@@ -264,7 +264,7 @@ FROM [dbo].[StudentRecordDocument]
 | select top 10 \*  from [file]  where 1=1  and userprofileid is not null and filename like 'signature%' and userprofileid in (select id from userprofile where instanceid = 31)  |
 |                                                                                                                                                                                 |
 
-# Queue tables
+# 17. Queue tables
 
 tables that are queues for jobs
 
@@ -282,7 +282,7 @@ SearchIndexQueue
 
 Queries for these can be found in \\Model\\SQL (+=link to my section on this?)
 
-# Audit, log, etc
+# 18. Audit, log, etc
 
 Log tables: LogEntry & LogOccurrence
 
@@ -317,7 +317,7 @@ Student-wide
 
 Queries for these can be found in \\Model\\SQL (+=link to my section on this?)
 
-# Sql queries in solution
+# 19. Sql queries in solution
 
 Model\\SQL\\
 
@@ -345,7 +345,7 @@ SC_Student & School Enrolment.sql
 
 SC_UncommonQueries.sql
 
-# Solr
+# 20. Solr
 
 Basics – indexes built that denormalizes the database
 
@@ -371,7 +371,7 @@ https://github.com/kmichetti/CFIS/wiki/Development-Notes\#solr-query-syntax
 
 Other ways to rebuild them (onenote)
 
-# PASI (Alberta Education's Provincial Approach to Student Information)
+# 21. PASI (Alberta Education's Provincial Approach to Student Information)
 
 Mention more info in SC help (link)
 
@@ -391,33 +391,33 @@ Error codes, etc
 Validation Rules  
 ( https://extranet.education.alberta.ca/pasidevnet/Docs/Business/validation_rules.html )
 
-## Pasiprep?
+## 21.1 Pasiprep?
 
 Tool used by schools, normally when they don’t have a PASI-enabled SIS, but some SchoolCloud users still check it (and edit in there??)
 
 <https://extranet.education.alberta.ca/pasidevnet/Docs/Business/pasiprep.html>
 
-# misc
+# 22. misc
 
-## How clients email
+## 22.1 How clients email
 
 (already in wiki?)
 
-## debugging in browser?
+## 22.2 debugging in browser?
 
 source
 
 inspect --\> model names
 
-## Other odd support stuff?
+## 22.3 Other odd support stuff?
 
-### Mail codes?
+### 22.3.1 Mail codes?
 
-## Certificates
+## 22.4 Certificates
 
 Required for
 
-# Misc I don’t know
+# 23. Misc I don’t know
 
 what's this?
 
@@ -425,15 +425,15 @@ FROM [dbo].[StudentStatusInfo]
 
 ![Graphical user interface, application, table Description automatically generated with medium confidence](media/f651da1a4c818fa53429eedd1d6f273a.png)
 
-# End
+# 24. End
 
-# 
+# 25. 
 
-# 
+# 26. 
 
-# Misc ref
+# 27. Misc ref
 
-## Ref table, checklist
+## 27.1 Ref table, checklist
 
 |                                     |              |                                        |                |                  |               |   |   |
 |-------------------------------------|--------------|----------------------------------------|----------------|------------------|---------------|---|---|
