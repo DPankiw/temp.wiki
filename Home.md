@@ -2,7 +2,7 @@
 
 # 2. Some Hardcoded
 
-  Codes for Authorities and Schools are in 'Model\DBClasses\Instance\Instance.cs'
+  Codes for Authorities and Schools are in `Model\DBClasses\Instance\Instance.cs`
  
   Non-school days are in `\Model\Extensions\DateTimeExtensions.cs` 
 \+ other mentions of where main things are  
