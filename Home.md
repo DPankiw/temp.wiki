@@ -67,7 +67,7 @@ There is one general instance setting table ("InstanceSetting") and a number of 
 * UserProfile
 
 
-\^setup/code tables
+\^setup/code tables  
 \*queue tables ([see](https://github.com/DPankiw/temp/wiki#17-queue-tables))
 
 </details>
