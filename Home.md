@@ -77,15 +77,15 @@ Some tables of the tables that are instance-driven: (list a few)  some are optio
 
 # 2. Hardcoded stuffs
 
-  Codes - Authority; School (onenote)\
+  Codes - Authority; School (onenote)  
 
-\+ file they are in\
+\+ file they are in  
 
-Non-school days code\
+Non-school days code  
 
-\+ other mentions of where main things are\
+\+ other mentions of where main things are  
 
-\*\*\* especially (only?) hard-coded stuff
+\*\*\* especially (only?) hard-coded stuff  
 
 How/where school days are calculated
 
