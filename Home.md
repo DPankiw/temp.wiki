@@ -26,13 +26,12 @@ There is one general instance setting table ("InstanceSetting") and a number of 
 </details>
 
 <details>
-<summary>Other Instance settings tables</summary>
-Some tables of the tables that are instance-driven: (list a few)  some are optional
+<summary>Some of the other tables that have (or can have, as it's optional) InstanceIDs</summary>
 
-* ApplicationStatus^
-* AssessmentType^
+* ApplicationStatus\^
+* AssessmentType\^
 * AuditRecord
-* AverageQueue*
+* AverageQueue\*
 * CommentBank^
 * ContactInfo
 * ContactType^
