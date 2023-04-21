@@ -395,7 +395,7 @@ VS – running solution against local DB updates your local indexes/documents of
 
 https://github.com/kmichetti/CFIS/wiki/Development-Notes#using-solr-admin-to-delete-indices 445454
 
-https://github.com/kmichetti/CFIS/wiki/Development-Notes\#solr-query-syntax
+https://github.com/kmichetti/CFIS/wiki/Development-Notes#solr-query-syntax
 
 Other ways to rebuild them (onenote)
 
