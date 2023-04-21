@@ -24,9 +24,10 @@ There is one general instance setting table ("InstanceSetting") and a number of 
 * User
 </details>
 
-* Some tables of the tables that are instance-driven: (list a few)  some are optional
 
-
+<details>
+<summary>Other Instance settings tables</summary>
+Some tables of the tables that are instance-driven: (list a few)  some are optional
 
 * ApplicationStatus
 * AssessmentType
@@ -38,7 +39,7 @@ There is one general instance setting table ("InstanceSetting") and a number of 
 * CoreAlert
 * CourseInfo
 * DocumentCategory
-* EmailQueue
+* EmailQueue*
 * Family
 * FileStatus
 * FileType
