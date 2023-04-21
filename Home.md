@@ -78,17 +78,11 @@ Some tables of the tables that are instance-driven: (list a few)  some are optio
 # 2. Hardcoded stuffs
 
   Codes - Authority; School (onenote)  
-
 \+ file they are in  
-
 Non-school days code  
-
 \+ other mentions of where main things are  
-
 \*\*\* especially (only?) hard-coded stuff  
-
 How/where school days are calculated
-
 `\\Model\\Extensions\\DateTimeExtensions.cs`
 
 * HolidayAllSchools (array of datetimes)
