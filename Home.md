@@ -1,17 +1,17 @@
-# 19. Sql queries in solution
+***
 
-<details>
-<summary>In Model\SQL\ folder</summary>
+# 2. Some Hardcoded
 
-* Find Values.sql
-* SC_After Hour Queries.sql
-* SC_Application.sql
-* SC_Attendance.sql
-* SC_Billing.sql
-* SC_CommonQueries.sql
-* SC_File.sql
-* SC_Marks.sql
-* SC_Student & School Enrolment.sql
-* SC_UncommonQueries.sql
+  Codes for Authorities and Schools are in 'Model\DBClasses\Instance\Instance.cs'
+ 
+  Non-school days are in `\Model\Extensions\DateTimeExtensions.cs` 
+\+ other mentions of where main things are  
+\*\*\* especially (only?) hard-coded stuff  
+How/where school days are calculated
 
-</details>
+
+* HolidayAllSchools (array of datetimes)
+
+* Holidays (dictionary – instanceId & (its) array of datetimes)
+
+***
