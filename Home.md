@@ -28,7 +28,7 @@ There is one general instance setting table ("InstanceSetting") and a number of 
 
 
 -   setup/code tables
--   queue tables ([see](https://github.com/DPankiw/temp/wiki/Home/_edit#17-queue-tables))
+-   queue tables ([see](https://github.com/DPankiw/temp/wiki#17-queue-tables))
 
 ***
 
