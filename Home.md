@@ -206,7 +206,7 @@ like school enrolment has the data that varies from year to year for a student
 
 headstart enrolment
 
-link to other wiki: https://github.com/kmichetti/CFIS/wiki/Tips,-Hotkeys,-Commands,-Etc.\#naming-convention-notes
+link to other wiki: https://github.com/kmichetti/CFIS/wiki/Tips,-Hotkeys,-Commands,-Etc.#naming-convention-notes
 
 Studentschoolenrolment.StateProvinceId \<\> 'isapplication'
 
