@@ -5,7 +5,7 @@ One record in each table for each instance (organization, school, etc).
 `Instance` is the main table. Schools that are not using SchoolCloud any longer aren't deleted, their "Active" column is set to false.
 
 <details>
-<summary>Other Instance settings tables</summary>
+<summary>Instance settings tables</summary>
 
 There is one general instance settings table ("InstanceSetting") and a number of specific settings tables -- named "InstanceSetting" + ... 
 
@@ -74,7 +74,7 @@ There is one general instance settings table ("InstanceSetting") and a number of
 
 ***
 
-# 2. Some Hardcoded spots
+# 2. A few Hardcoded spots
 
 Codes for Authorities and Schools are in `Model\DBClasses\Instance\Instance.cs`
  
@@ -97,26 +97,46 @@ List ones that aren't in UI
 
 How users are separated on User page
 
-Roles: All except two are check/set to allow, but 2 are check/set to disallow/restrict.
+Roles: Most are check/set to allow, but two are check/set to disallow/restrict.
 
-
-That just giving admin access, doesn’t give access to every other setting (not == super user)
+Just giving Admin role, doesn’t give access to all parts of SchoolCloud (doesn't override every other setting (not == super user))
 
 
 # 4. Misc db stuff
 
 Tables can have soft deletion and/or invisible
 <details>
-<summary>Tables with soft deleted records.</summary>
-(as of 2023-04-14)
+<summary>Tables with soft deleted records (have IsDeleted column)...</summary>
 
-![image](https://user-images.githubusercontent.com/115666224/232158887-7967475d-a418-42ee-9b4a-95c4986c516b.png)
+* CourseEnrolmentInfo
+* CourseSection
+* CourseSectionPhysicalRoom
+* CredentialRequirementExemptionInfo
+* EnrolmentUser
+* EvaluatedMarkInfo
+* ExamInfo
+* ExamMarkInfo
+* ExamSittingInfo
+* File
+* ReferralUserProfile
+* ResponsibleSchool
+* RoomUser
+* SectionInfo
+* StudentExternalCredentialInfo
+* StudentSchoolEnrolment
+
 </details>
 <details>
-<summary>Tables with records that can be hidden.</summary>
-(as of 2023-04-14)
+<summary>Tables with records that can be hidden (have Invisible column)...</summary>
 
-![image](https://user-images.githubusercontent.com/115666224/232160771-c7ef1ce2-3327-4b69-85e1-db6e0f203c34.png)
+* CourseEnrolmentInfo
+* EvaluatedMarkInfo
+* Referral
+* SectionInfo
+* StudentInfo
+* StudentRecordDocument
+* StudentSchoolEnrolment
+
 </details>
 
 
