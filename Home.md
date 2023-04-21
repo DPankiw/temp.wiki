@@ -362,31 +362,22 @@ Queries for these can be found in \\Model\\SQL (+=link to my section on this?)
 
 # 19. Sql queries in solution
 
-Model\\SQL\\
+<details>
+<summary>In Model\SQL\ folder</summary>
 
-![Graphical user interface, application Description automatically generated](media/a85609d9b16738351950209e5d176b92.png)
+* Find Values.sql
+* SC_After Hour Queries.sql
+* SC_Application.sql
+* SC_Attendance.sql
+* SC_Billing.sql
+* SC_CommonQueries.sql
+* SC_File.sql
+* SC_Marks.sql
+* SC_Student & School Enrolment.sql
+* SC_UncommonQueries.sql
 
-\\Model\\SQL
+</details>
 
-Find Values.sql
-
-SC_After Hour Queries.sql
-
-SC_Application.sql
-
-SC_Attendance.sql
-
-SC_Billing.sql
-
-SC_CommonQueries.sql
-
-SC_File.sql
-
-SC_Marks.sql
-
-SC_Student & School Enrolment.sql
-
-SC_UncommonQueries.sql
 
 # 20. Solr
 
