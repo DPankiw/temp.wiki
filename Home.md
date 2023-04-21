@@ -29,28 +29,28 @@ There is one general instance setting table ("InstanceSetting") and a number of 
 <summary>Other Instance settings tables</summary>
 Some tables of the tables that are instance-driven: (list a few)  some are optional
 
-* ApplicationStatus
-* AssessmentType
+* ApplicationStatus^
+* AssessmentType^
 * AuditRecord
-* AverageQueue
-* CommentBank
+* AverageQueue*
+* CommentBank^
 * ContactInfo
-* ContactType
+* ContactType^
 * CoreAlert
 * CourseInfo
-* DocumentCategory
+* DocumentCategory^
 * EmailQueue*
 * Family
-* FileStatus
-* FileType
-* Indicator
-* IndicatorType
+* FileStatus^
+* FileType^
+* Indicator^
+* IndicatorType^
 * InstanceStatistic
 * Location
 * LogEntry
-* MarkInfoStatus
-* MarkInfoType
-* NoteType
+* MarkInfoStatus^
+* MarkInfoType^
+* NoteType^
 * Organization
 * OrganizationType
 * PASIUpdateQueue
@@ -59,7 +59,7 @@ Some tables of the tables that are instance-driven: (list a few)  some are optio
 * Referral
 * ReferralType
 * ScheduleSetting
-* SearchIndexQueue
+* SearchIndexQueue*
 * SectionDate
 * SectionInfo
 * SpecificOutcome
@@ -68,8 +68,8 @@ Some tables of the tables that are instance-driven: (list a few)  some are optio
 * UserProfile
 
 
--   setup/code tables
--   queue tables ([see](https://github.com/DPankiw/temp/wiki#17-queue-tables))
+\^setup/code tables
+\*queue tables ([see](https://github.com/DPankiw/temp/wiki#17-queue-tables))
 
 </details>
 
