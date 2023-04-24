@@ -615,10 +615,18 @@ https://github.com/kmichetti/CFIS/wiki/Development-Notes#solr-query-syntax
 # 15. PASI (Alberta Education's Provincial Approach to Student Information)
 
 ## 15.1 Basic Information
+The primary objective of the Provincial Approach to Student Information (PASI) system is to securely share Student information with those stakeholders who need it. 
 
-Pasi fields that denote syncing
+More info in SC help (https://schoolcloud.ca/Help) - mostly under Student tab, but some in FAQ as well.
 
-Which ones would/could be synced (tables that have "IncludeInSynchronization" in them):
+Welcome to the PASI Wiki : ( https://extranet.education.alberta.ca/pasidevnet/Docs/Business/start.html )
+
+Validation Rules (for Error codes, etc) : ( https://extranet.education.alberta.ca/pasidevnet/Docs/Business/validation_rules.html )
+
+
+<details>
+<summary>Tables that have "IncludeInSynchronization"</summary>
+
 * `CourseEnrolmentInfo`
 * `CourseInfo`
 * `EvaluatedMarkInfo`
@@ -627,13 +635,9 @@ Which ones would/could be synced (tables that have "IncludeInSynchronization" in
 * `StudentRecordDocument`
 * `StudentSchoolEnrolment`
 
+</details>
 
-More info in SC help (https://schoolcloud.ca/Help) - mostly under Student tab, but some in FAQ as well.
 
-
-Welcome to the PASI Wiki : ( https://extranet.education.alberta.ca/pasidevnet/Docs/Business/start.html )
-
-Validation Rules (for Error codes, etc) : ( https://extranet.education.alberta.ca/pasidevnet/Docs/Business/validation_rules.html )
 
 
 ## 15.2 PASIprep
