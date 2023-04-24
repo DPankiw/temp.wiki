@@ -1,13 +1,13 @@
 ***
 # 1. Instance tables
-One record in each table for each instance (organization, school, etc).
+One record in each table for each instance (organization/ school).
 
 `Instance` is the main table. Schools that are not using SchoolCloud any longer aren't deleted, their "Active" column is set to false.
 
 <details>
 <summary>Instance settings tables</summary>
 
-There is one general instance settings table ("InstanceSetting") and a number of specific settings tables -- named "InstanceSetting" + ... 
+There is one general instance settings table (`InstanceSetting`) and a number of specific settings tables -- named "InstanceSetting" + ... 
 
 * Application
 * Billing
@@ -26,45 +26,45 @@ There is one general instance settings table ("InstanceSetting") and a number of
 </details>
 
 <details>
-<summary>Some of the other tables that have (or can have, as sometimes it's optional) InstanceIDs</summary>
+<summary>Sampling of the other tables that have (or can have, as sometimes it's optional) InstanceIDs</summary>
 
-* ApplicationStatus\^
-* AssessmentType\^
-* AuditRecord
-* AverageQueue\*
-* CommentBank^
-* ContactInfo
-* ContactType^
-* CoreAlert
-* CourseInfo
-* DocumentCategory^
-* EmailQueue*
-* Family
-* FileStatus^
-* FileType^
-* Indicator^
-* IndicatorType^
-* InstanceStatistic
-* Location
-* LogEntry
-* MarkInfoStatus^
-* MarkInfoType^
-* NoteType^
-* Organization
-* OrganizationType
-* PASIUpdateQueue
-* PaymentType
-* PhysicalRoom
-* Referral
-* ReferralType
-* ScheduleSetting
-* SearchIndexQueue*
-* SectionDate
-* SectionInfo
-* SpecificOutcome
-* StudentRecordDocument
-* TransportationType
-* UserProfile
+* `ApplicationStatus`\^
+* `AssessmentType`\^
+* `AuditRecord`
+* `AverageQueue`\*
+* `CommentBank`^
+* `ContactInfo`
+* `ContactType`^
+* `CoreAlert`
+* `CourseInfo`
+* `DocumentCategory`^
+* `EmailQueue`*
+* `Family`
+* `FileStatus`^
+* `FileType`^
+* `Indicator`^
+* `IndicatorType`^
+* `InstanceStatistic`
+* `Location`
+* `LogEntry`
+* `MarkInfoStatus`^
+* `MarkInfoType`^
+* `NoteType`^
+* `Organization`
+* `OrganizationType`
+* `PASIUpdateQueue`
+* `PaymentType`
+* `PhysicalRoom`
+* `Referral`
+* `ReferralType`
+* `ScheduleSetting`
+* `SearchIndexQueue`*
+* `SectionDate`
+* `SectionInfo`
+* `SpecificOutcome`
+* `StudentRecordDocument`
+* `TransportationType`
+* `UserProfile`
 
 
 \^setup/code tables  
@@ -279,7 +279,7 @@ Note: Parents/Guardians set up here are not the same as Parent User accounts - b
 
 
 <details>
-<summary>ContactInfo linked to from various spots</summary>
+<summary>ContactInfo is linked to from...</summary>
 
       
 | Table                  | Column                           |
@@ -306,7 +306,7 @@ Note: Parents/Guardians set up here are not the same as Parent User accounts - b
 
 
 
-# 8. school year (settings) and things are are (usually) school year driven
+# 8. Tables by (or related to) School Year
 
 ## 8.1 School Year Terms
 
@@ -364,10 +364,9 @@ These are (can be) set in SchoolCloud: Under Admin > Settings > Section Term
 
 `StudentSchoolEnrolment` – created yearly (or for length of time student is at the school during schoolyear - with some exceptions)
 
-Extended
 `HeadStartEnrolment` - see https://github.com/kmichetti/CFIS/wiki/Tips,-Hotkeys,-Commands,-Etc.#naming-convention-notes
 
-`ExtendedSchoolEnrolmentInfo'
+`ExtendedSchoolEnrolmentInfo' - a few additional fields
 
 
 Note: Applications are also stored in StudentSchoolEnrolment, so to exclude them:
