@@ -74,14 +74,14 @@ There is one general instance settings table ("InstanceSetting") and a number of
 
 ***
 
-# 2. Some hardcoded data
+# 2. Hard-coded data
 
 Codes for Authorities and Schools are in `Model\DBClasses\Instance\Instance.cs`
  
 Non-school days are in `\Model\Extensions\DateTimeExtensions.cs` 
 
-* HolidayAllSchools (array of datetimes)
-* Holidays (dictionary – instanceId & (its) array of datetimes)
+* `HolidayAllSchools` (array of datetimes)
+* `Holidays` (dictionary – instanceId & (its) array of datetimes)
 
 ***
 
@@ -89,9 +89,9 @@ Non-school days are in `\Model\Extensions\DateTimeExtensions.cs`
 
 ## 3.1 Tables
 
-AspNetUsers & UserProfile  
-AspNetRoles holds all User roles, disciplines  
-AspNetUserRoles for AspNetUsers-Roles  
+`AspNetUsers` & `UserProfile`  
+`AspNetRoles` holds all User roles, disciplines  
+`AspNetUserRoles` for `AspNetUsers`-`Roles`  
 
 ## 3.2 Roles
 These roles aren't available for editing in SchoolCloud, but determine  which button users are shown on the User page:  
@@ -153,7 +153,7 @@ Tables can have soft deletion and/or invisible
 
 
 
-# 5. Student stuff
+# 5. Students
 
 Main table: `StudentInfo`
 
@@ -242,14 +242,14 @@ Relationship noted by `.RelationshipId` (`Relationship` table)
 
 Note: Parents/Guardians set up here are not the same as Parent User accounts - but they are (can be) linked
 
-* the link is FamilyMember.UserProfileId = UserProfile.Id
+* the link is `FamilyMember.UserProfileId = UserProfile.Id`
 
 <details>
 <summary>Other FamilyMember tables</summary>
 
-* FamilyMemberApplication
-* FamilyMemberCitizenship
-* FamilyMemberCulture
+* `FamilyMemberApplication`
+* `FamilyMemberCitizenship`
+* `FamilyMemberCulture`
 
 </details>
 
