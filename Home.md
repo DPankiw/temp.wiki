@@ -117,9 +117,7 @@ Note that just giving the Admin role, doesn’t give access to all parts of Scho
 
 # 4. Special table fields
 
-A couple of special table fields are:
-
-Tables can have soft deletion and/or invisible
+A couple of special table fields are used in some tables to allow for soft deletion and/or hiding or records.
 <details>
 <summary>Tables with soft deleted records (have IsDeleted column)...</summary>
 
@@ -493,7 +491,7 @@ insert diagram??
 
 # 11. Audit and Log tables
 
-Log tables: LogEntry & LogOccurrence
+Log tables: `LogEntry` & `LogOccurrence`
 <details>
 <summary>SQL files in Solution...</summary>
 
@@ -502,7 +500,7 @@ Log tables: LogEntry & LogOccurrence
 
 </details>
 
-Audit tables: AuditRecord & AuditRecordProperty
+Audit tables: `AuditRecord` & `AuditRecordProperty`
 <details>
 <summary>SQL files in Solution...</summary>
 
@@ -512,9 +510,9 @@ Audit tables: AuditRecord & AuditRecordProperty
 
 </details>
 
-                                                             
-                                                               In SchoolCloud, history can be viewed...
-															   
+
+In SchoolCloud, history can be viewed...
+
 * in its entirety: Admin -> History
 by student: 
 
